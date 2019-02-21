@@ -11,3 +11,17 @@ Att byta konto mellan skolkonto och mitt personliga konto i git. Försöker fort
 * Nästa gång:
 
 Börja göra sidan
+
+# 2019-02-21
+
+* Vad du gjort:
+
+Börjat göra första sidan. Med att kunna visa posts. Gjort en databas.
+
+* Problem
+
+CSS. Lite att komma ihåg vilka element som finns, men är för jag inte använder HTML så mycket.
+
+* Nästa gång:
+
+Fortsätta med förstasidan, lägga till inloggningssystem. Även kanske lägga till så man gå in på varje enskild post
