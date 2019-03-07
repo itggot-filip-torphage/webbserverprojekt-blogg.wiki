@@ -1,3 +1,17 @@
+# 2019-03-07
+
+* Vad du gjort:
+
+Lagt till inloggning och registrering.
+
+* Problem
+
+Att hålla sessions secure. är väldigt osäkert just nu men vet inte vad som krävs för kursen
+
+* Nästa gång:
+
+Börja göra profilsida och inlägg
+
 # 2019-02-07
 
 * Vad du gjort:
