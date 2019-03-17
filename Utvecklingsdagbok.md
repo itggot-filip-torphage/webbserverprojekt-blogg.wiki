@@ -1,3 +1,17 @@
+# 2019-03-14
+
+* Vad du gjort:
+
+Fixa bilder på sidan, lägga upp posts och redigera dem
+
+* Problem
+
+Fixa bilder var ett problem och tog en tid att lösa
+
+* Nästa gång:
+
+Radera posts, kolla checklista om allt är gjort.
+
 # 2019-03-07
 
 * Vad du gjort:
